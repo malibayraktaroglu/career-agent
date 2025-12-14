@@ -1,0 +1,36 @@
+/* ... previous styles ... */
+
+/* Unlock Potential CTA */
+.unlock-potential-cta {
+    margin-top: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    border: 1px solid #bae6fd;
+    border-radius: 1rem;
+    text-align: center;
+    animation: slideUpFade 0.5s ease-out;
+}
+
+.unlock-content h3 {
+    color: #0c4a6e;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.unlock-content p {
+    color: #0369a1;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
