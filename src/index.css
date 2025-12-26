@@ -1,18 +1,37 @@
 :root {
   /* Colors - Professional & Clean */
-  --color-bg-primary: #ffffff;
-  --color-bg-secondary: #f8fafc;
-  /* Slate 50 */
-  --color-text-primary: #0f172a;
-  /* Slate 900 */
-  --color-text-secondary: #64748b;
+  --brand-primary: #0f172a;
+  /* Deep Navy - Matches HubPage */
+  --brand-accent: #2563eb;
+  /* Action Blue */
+  --brand-accent-hover: #1d4ed8;
+
+  --bg-page: #f3f4f6;
+  /* Light Business Gray */
+  --bg-card: #ffffff;
+  --bg-header: #ffffff;
+
+  --text-main: #1e293b;
+  /* Slate 800 */
+  --text-secondary: #64748b;
   /* Slate 500 */
-  --color-accent: #2563eb;
-  /* Royal Blue */
-  --color-accent-hover: #1d4ed8;
+  --text-on-dark: #ffffff;
+
+  /* Legacy variable mappings for backward compatibility */
+  --color-bg-primary: var(--bg-card);
+  --color-bg-secondary: var(--bg-page);
+  --color-text-primary: var(--text-main);
+  --color-text-secondary: var(--text-secondary);
+  --color-accent: var(--brand-accent);
+  --color-accent-hover: var(--brand-accent-hover);
   --color-warning: #eab308;
-  /* Yellow 500 */
   --color-border: #e2e8f0;
+
+  /* Shadows & Radius */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
 
   /* Typography */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -22,16 +41,11 @@
   --container-width: 1200px;
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
   font-family: var(--font-sans);
-  background-color: var(--color-bg-primary);
-  color: var(--color-text-primary);
+  background-color: var(--bg-page);
+  /* Global background change */
+  color: var(--text-main);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
